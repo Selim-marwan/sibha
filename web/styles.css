@@ -709,16 +709,6 @@ h1 em {
   border-top: 1px solid var(--line-soft);
 }
 
-.install-note a {
-  color: var(--gold-soft);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.install-note a:hover {
-  color: var(--gold);
-}
-
 /* ---------- Footer ---------- */
 
 footer {
