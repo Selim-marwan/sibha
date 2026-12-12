@@ -666,6 +666,43 @@ h1 em {
   color: var(--gold-soft);
 }
 
+.install-note {
+  max-width: 460px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.install-note-title {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.install-note p {
+  margin: 0 0 8px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--muted-2);
+}
+
+.install-note p:last-child {
+  margin-bottom: 0;
+}
+
+.install-note strong {
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.install-note em {
+  font-style: normal;
+  color: var(--gold-soft);
+}
+
 /* ---------- Footer ---------- */
 
 footer {
