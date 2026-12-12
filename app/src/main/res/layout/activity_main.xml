@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="28dp"
+        android:paddingTop="44dp"
+        android:paddingEnd="28dp"
+        android:paddingBottom="36dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.5"
+            android:text="SIBHA"
+            android:textColor="#D8BA7C"
+            android:textSize="11sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="سُبْحَانَ اللَّهِ"
+            android:textColor="#F4EFE3"
+            android:textSize="34sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.32"
+            android:text="SUBHANALLAH"
+            android:textColor="#8EA096"
+            android:textSize="11sp" />
+
+        <com.sibha.overlay.SibhaOrbView
+            android:id="@+id/preview_orb"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_marginTop="34dp"
+            android:clickable="true"
+            android:contentDescription="Sibha counter. Tap to count."
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/status_line"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:fontFamily="sans-serif"
+            android:letterSpacing="0.02"
+            android:text="0 counted  ·  target 33"
+            android:textColor="#93A39A"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/chip_33"
+                style="@style/Chip"
+                android:text="33"
+                android:textColor="#D5DDD6" />
+
+            <TextView
+                android:id="@+id/chip_99"
+                style="@style/Chip"
+                android:text="99"
+                android:textColor="#D5DDD6" />
+
+            <TextView
+                android:id="@+id/chip_open"
+                style="@style/Chip"
+                android:text="∞"
+                android:textColor="#D5DDD6" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/toggle_button"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/bg_toggle_gold"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:letterSpacing="0.03"
+            android:text="Enable floating sibha"
+            android:textColor="#141A16"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/permission_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="Needs the “Display over other apps” permission"
+            android:textColor="#C6A665"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/reset_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif"
+            android:letterSpacing="0.04"
+            android:padding="12dp"
+            android:text="Reset counter"
+            android:textColor="#8EA096"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:text="Runs above other apps using an overlay.\nLong-press the floating orb for options."
+            android:textColor="#5E6D64"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+</ScrollView>
