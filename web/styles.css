@@ -703,6 +703,22 @@ h1 em {
   color: var(--gold-soft);
 }
 
+.install-assure {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.install-note a {
+  color: var(--gold-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.install-note a:hover {
+  color: var(--gold);
+}
+
 /* ---------- Footer ---------- */
 
 footer {
